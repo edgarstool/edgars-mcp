@@ -3,7 +3,9 @@ __pycache__/
 *.pyc
 *.log
 desktop.ini
+*.bak
 *.bak-*
+*.bak.*
 .screenshots/
 reports/
 logs/
@@ -30,3 +32,15 @@ node_modules/
 
 # secrets / op env files - never commit
 op.env
+.env
+.env.*
+!.env.example
+
+# 本機編輯器 / 作業系統雜訊
+.idea/
+.vscode/
+.DS_Store
+
+# wrangler / miniflare 執行期狀態：每次本機啟動都會重建，不入版控
+.wrangler/
+**/.wrangler/

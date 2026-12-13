@@ -23,6 +23,9 @@ Windows Scheduled Task
   -> server_http.py :8765
 ```
 
+執行期資料（`.wrangler/`、`*.bak.*`、輪替狀態檔）不入版控；從乾淨 clone 重建、測試與
+既有工作區遷移步驟見 `docs/runtime-data.md`。
+
 ## Retired architecture
 
 The legacy secret-runner/bootstrap launchers, container bootstrap, and retired batch launchers are removed and are not fallbacks.
